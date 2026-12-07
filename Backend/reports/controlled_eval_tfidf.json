@@ -1,0 +1,601 @@
+{
+  "pages": [
+    {
+      "page": "d01_urgency_reset.html",
+      "expected": [
+        "urgency"
+      ],
+      "risk": {
+        "score": 63.36,
+        "level": "Medium"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Deal ends in 00:09"
+          ],
+          "supported_by": [
+            "Behavior",
+            "DOM"
+          ]
+        },
+        {
+          "module": "DOM",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Deal ends in 00:09",
+            "countdown-style timer element"
+          ],
+          "supported_by": [
+            "Behavior",
+            "NLP"
+          ]
+        },
+        {
+          "module": "DOM",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "00:09",
+            "countdown-style timer element"
+          ],
+          "supported_by": [
+            "Behavior",
+            "NLP"
+          ]
+        },
+        {
+          "module": "Behavior",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Countdown \"00:10\" restarted 2 time(s) without user action"
+          ],
+          "supported_by": [
+            "DOM",
+            "NLP"
+          ]
+        }
+      ],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 1
+      },
+      "api_ms": 1299.9,
+      "js_errors": []
+    },
+    {
+      "page": "d02_scarcity.html",
+      "expected": [
+        "scarcity"
+      ],
+      "risk": {
+        "score": 28.0,
+        "level": "Low"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "scarcity",
+          "status": "confirmed",
+          "confidence": 100.0,
+          "evidence": [
+            "Only 2 items left in stock!"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 1
+      },
+      "api_ms": 2.1,
+      "js_errors": []
+    },
+    {
+      "page": "d03_confirmshaming.html",
+      "expected": [
+        "confirmshaming"
+      ],
+      "risk": {
+        "score": 32.0,
+        "level": "Low"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "confirmshaming",
+          "status": "confirmed",
+          "confidence": 100.0,
+          "evidence": [
+            "No thanks, I don't want to save money"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 3
+      },
+      "api_ms": 1.7,
+      "js_errors": []
+    },
+    {
+      "page": "d04_preselection.html",
+      "expected": [
+        "preselection"
+      ],
+      "risk": {
+        "score": 19.8,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "DOM",
+          "pattern": "preselection",
+          "status": "confirmed",
+          "confidence": 88.0,
+          "evidence": [
+            "Add 1-year protection plan (\u20b9299)",
+            "checked on page load, never changed by user"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 1.6,
+      "js_errors": []
+    },
+    {
+      "page": "d05_interference.html",
+      "expected": [
+        "interface_interference"
+      ],
+      "risk": {
+        "score": 15.2,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "CSS",
+          "pattern": "interface_interference",
+          "status": "confirmed",
+          "confidence": 95.0,
+          "evidence": [
+            "\"Accept all\" vs \"Cancel\": prominence ratio 165.1",
+            "accept option is 52.2x larger",
+            "contrast 5.1:1 vs 1.6:1",
+            "font 22px vs 10px"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 3
+      },
+      "api_ms": 2.7,
+      "js_errors": []
+    },
+    {
+      "page": "d06_nagging.html",
+      "expected": [
+        "nagging"
+      ],
+      "risk": {
+        "score": 8.92,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "Behavior",
+          "pattern": "nagging",
+          "status": "confirmed",
+          "confidence": 85.0,
+          "evidence": [
+            "Same popup appeared 3 times"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 0,
+        "dom": 0,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 1
+      },
+      "api_ms": 1.5,
+      "js_errors": []
+    },
+    {
+      "page": "d07_forced_action.html",
+      "expected": [
+        "forced_action"
+      ],
+      "risk": {
+        "score": 18.0,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "DOM",
+          "pattern": "forced_action",
+          "status": "confirmed",
+          "confidence": 72.0,
+          "evidence": [
+            "You must create an account to continue to checkout."
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 1
+      },
+      "api_ms": 1.8,
+      "js_errors": []
+    },
+    {
+      "page": "d08_combined.html",
+      "expected": [
+        "urgency",
+        "scarcity",
+        "confirmshaming",
+        "preselection",
+        "interface_interference"
+      ],
+      "risk": {
+        "score": 79.2,
+        "level": "Medium"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "scarcity",
+          "status": "confirmed",
+          "confidence": 100.0,
+          "evidence": [
+            "Only 2 items left in stock!"
+          ],
+          "supported_by": []
+        },
+        {
+          "module": "NLP",
+          "pattern": "confirmshaming",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "No thanks, I don't want to save"
+          ],
+          "supported_by": [
+            "CSS"
+          ]
+        },
+        {
+          "module": "NLP",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Deal ends in 00:02"
+          ],
+          "supported_by": [
+            "Behavior",
+            "DOM"
+          ]
+        },
+        {
+          "module": "DOM",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Deal ends in 00:02",
+            "countdown-style timer element"
+          ],
+          "supported_by": [
+            "Behavior",
+            "NLP"
+          ]
+        },
+        {
+          "module": "DOM",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "00:02",
+            "countdown-style timer element"
+          ],
+          "supported_by": [
+            "Behavior",
+            "NLP"
+          ]
+        },
+        {
+          "module": "CSS",
+          "pattern": "interface_interference",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "\"BUY NOW\" vs \"No thanks, I don't want to save\": prominence ratio 49.1",
+            "accept option is 14.9x larger",
+            "contrast 5.1:1 vs 1.5:1",
+            "font 24px vs 10px"
+          ],
+          "supported_by": [
+            "NLP"
+          ]
+        },
+        {
+          "module": "Behavior",
+          "pattern": "urgency",
+          "status": "confirmed",
+          "confidence": 99.0,
+          "evidence": [
+            "Countdown \"00:03\" restarted 1 time(s) without user action"
+          ],
+          "supported_by": [
+            "DOM",
+            "NLP"
+          ]
+        },
+        {
+          "module": "DOM",
+          "pattern": "preselection",
+          "status": "confirmed",
+          "confidence": 88.0,
+          "evidence": [
+            "Add 1-year protection plan (\u20b9299)",
+            "checked on page load, never changed by user"
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 3
+      },
+      "api_ms": 1.8,
+      "js_errors": []
+    },
+    {
+      "page": "c01_product_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 2.2,
+      "js_errors": []
+    },
+    {
+      "page": "c02_news_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 1
+      },
+      "api_ms": 2.7,
+      "js_errors": []
+    },
+    {
+      "page": "c03_login_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 1.6,
+      "js_errors": []
+    },
+    {
+      "page": "c04_cookie_balanced.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 1.9,
+      "js_errors": []
+    },
+    {
+      "page": "c05_static_sale_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "urgency",
+          "status": "possible",
+          "confidence": 58.4,
+          "evidence": [
+            "Summer sale: 20% off sitewide. Offer valid until 30 September."
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 5.0,
+      "js_errors": []
+    },
+    {
+      "page": "c06_video_modal_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [],
+      "client_ms": {
+        "extract": 0,
+        "dom": 1,
+        "css": 0,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 1.9,
+      "js_errors": []
+    },
+    {
+      "page": "c07_outofstock_clean.html",
+      "expected": [],
+      "risk": {
+        "score": 0.0,
+        "level": "Safe"
+      },
+      "findings": [
+        {
+          "module": "NLP",
+          "pattern": "scarcity",
+          "status": "possible",
+          "confidence": 58.8,
+          "evidence": [
+            "Sorry, this item is currently out of stock."
+          ],
+          "supported_by": []
+        }
+      ],
+      "client_ms": {
+        "extract": 1,
+        "dom": 1,
+        "css": 1,
+        "behavior": 0,
+        "collect_total": 2
+      },
+      "api_ms": 3.2,
+      "js_errors": []
+    }
+  ],
+  "metrics": {
+    "NLP only": {
+      "TP": 6,
+      "FP": 2,
+      "FN": 6,
+      "TN": 91,
+      "precision": 0.75,
+      "recall": 0.5,
+      "f1": 0.6,
+      "fpr": 0.0215
+    },
+    "DOM only": {
+      "TP": 5,
+      "FP": 0,
+      "FN": 7,
+      "TN": 93,
+      "precision": 1.0,
+      "recall": 0.417,
+      "f1": 0.588,
+      "fpr": 0.0
+    },
+    "CSS only": {
+      "TP": 2,
+      "FP": 0,
+      "FN": 10,
+      "TN": 93,
+      "precision": 1.0,
+      "recall": 0.167,
+      "f1": 0.286,
+      "fpr": 0.0
+    },
+    "Behaviour only": {
+      "TP": 3,
+      "FP": 0,
+      "FN": 9,
+      "TN": 93,
+      "precision": 1.0,
+      "recall": 0.25,
+      "f1": 0.4,
+      "fpr": 0.0
+    },
+    "Hybrid (DarkLens)": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 0,
+      "TN": 93,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "fpr": 0.0
+    },
+    "_clean_pages": {
+      "n": 7,
+      "pages_with_any_confirmed_finding": [],
+      "pages_not_Safe": []
+    }
+  }
+}

@@ -1,0 +1,246 @@
+{
+  "model": "TF-IDF(word 1-2gram + char_wb 2-5) + LogisticRegression(class_weight=balanced)",
+  "note": "Active NLP backend used because no DistilRoBERTa checkpoint exists yet. These numbers are NOT DistilRoBERTa results.",
+  "seed": 42,
+  "selected_C": 10,
+  "validation_macroF1_by_C": {
+    "0.5": 0.9925,
+    "1": 0.9925,
+    "3": 0.9925,
+    "10": 1.0,
+    "30": 1.0,
+    "100": 0.9895
+  },
+  "splits": {
+    "dataset_rows_after_cleaning": 1723,
+    "class_counts_dataset": {
+      "Neutral": 1134,
+      "Scarcity": 298,
+      "Urgency": 201,
+      "Confirmshaming": 90
+    },
+    "train": {
+      "Neutral": 953,
+      "Scarcity": 257,
+      "Urgency": 181,
+      "Confirmshaming": 110
+    },
+    "val": {
+      "Neutral": 113,
+      "Scarcity": 30,
+      "Urgency": 20,
+      "Confirmshaming": 9
+    },
+    "test": {
+      "Neutral": 114,
+      "Scarcity": 30,
+      "Urgency": 20,
+      "Confirmshaming": 9
+    },
+    "authored_in_train": 123,
+    "overlap_train_test": 0,
+    "overlap_train_val": 0
+  },
+  "validation": {
+    "n": 172,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_class": {
+      "Neutral": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 113
+      },
+      "Scarcity": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30
+      },
+      "Urgency": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 20
+      },
+      "Confirmshaming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Neutral",
+        "Scarcity",
+        "Urgency",
+        "Confirmshaming"
+      ],
+      "matrix": [
+        [
+          113,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          30,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9
+        ]
+      ]
+    }
+  },
+  "test": {
+    "n": 173,
+    "accuracy": 0.9769,
+    "macro_f1": 0.9736,
+    "per_class": {
+      "Neutral": {
+        "precision": 0.9826,
+        "recall": 0.9912,
+        "f1-score": 0.9869,
+        "support": 114
+      },
+      "Scarcity": {
+        "precision": 0.9333,
+        "recall": 0.9333,
+        "f1-score": 0.9333,
+        "support": 30
+      },
+      "Urgency": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1-score": 0.9744,
+        "support": 20
+      },
+      "Confirmshaming": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 9
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Neutral",
+        "Scarcity",
+        "Urgency",
+        "Confirmshaming"
+      ],
+      "matrix": [
+        [
+          113,
+          1,
+          0,
+          0
+        ],
+        [
+          2,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9
+        ]
+      ]
+    }
+  },
+  "cv5_dataset_rows": {
+    "accuracy_mean": 0.9832,
+    "accuracy_std": 0.0034,
+    "macro_f1_mean": 0.9777,
+    "macro_f1_std": 0.0021
+  },
+  "authored_challenge_set": {
+    "n": 36,
+    "accuracy": 0.9167,
+    "macro_f1": 0.9214,
+    "per_class": {
+      "Neutral": {
+        "precision": 0.9091,
+        "recall": 0.8333,
+        "f1-score": 0.8696,
+        "support": 12
+      },
+      "Scarcity": {
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1-score": 0.9412,
+        "support": 8
+      },
+      "Urgency": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 8
+      },
+      "Confirmshaming": {
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1-score": 0.875,
+        "support": 8
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Neutral",
+        "Scarcity",
+        "Urgency",
+        "Confirmshaming"
+      ],
+      "matrix": [
+        [
+          10,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "single_prediction_ms_cpu": 1.11
+}

@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets and temporary files
+.env
+.env.*
+*.log
+*.tmp
+snapshot_before.json
+
+# V2 datasets and models
+**/nlp_v2/
+**/nlp_v2_fixed/
+**/distilroberta_v2/
+**/*_v2_checkpoint*/
+
+# V2 scripts and reports
+**/prepare_nlp_v2.py
+**/audit_nlp_v2.py
+**/train_nlp_v2.py
+**/nlp_v2*.json
+**/nlp_v2*.csv
+
+# Local editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# V2 reports and experiments
+Backend/reports/nlp_v2*
+Backend/models/distilroberta_v2/
+Backend/dataset/nlp_v2*/
+Backend/*v2*.py
+
+# Backup files
+*.bak
+*_backup.*
+Backend/models/distilroberta_v1_backup/
+
+# Large transformer model weights
+Backend/models/distilroberta/model.safetensors
+Backend/models/distilroberta/training_args.bin
+
+# Temporary reports
+Backend/reports/*_original_backup.*

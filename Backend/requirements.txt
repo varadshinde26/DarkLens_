@@ -1,0 +1,16 @@
+# Versions marked "verified" were confirmed working on the project owner's Windows machine
+# (health check 200, /analyze OK, 5 FastAPI endpoint tests passing).
+# Earlier FastAPI/Starlette combinations produced HTTP 500 from fastapi.telemetry; do not downgrade.
+fastapi==0.141.1          # verified
+starlette==1.7.0          # verified
+uvicorn[standard]>=0.29
+pydantic>=2.6
+scikit-learn==1.7.2       # verified (model retrained locally; metrics reproduced exactly)
+joblib>=1.3
+numpy>=1.26
+pandas>=2.1
+# Optional: only needed for the DistilRoBERTa backend (train_distilroberta.py / inference)
+# torch>=2.2
+# transformers>=4.40
+# datasets>=2.18
+# accelerate>=0.28

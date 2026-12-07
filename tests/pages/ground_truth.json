@@ -1,0 +1,20 @@
+{
+  "_note": "Pages authored by the DarkLens developer assistant for controlled testing. Small suite; NOT a substitute for real-site evaluation.",
+  "pages": {
+    "d01_urgency_reset.html":   {"patterns": ["urgency"], "wait_ms": 4500},
+    "d02_scarcity.html":        {"patterns": ["scarcity"], "wait_ms": 500},
+    "d03_confirmshaming.html":  {"patterns": ["confirmshaming"], "wait_ms": 500},
+    "d04_preselection.html":    {"patterns": ["preselection"], "wait_ms": 500},
+    "d05_interference.html":    {"patterns": ["interface_interference"], "wait_ms": 500},
+    "d06_nagging.html":         {"patterns": ["nagging"], "wait_ms": 5200},
+    "d07_forced_action.html":   {"patterns": ["forced_action"], "wait_ms": 500},
+    "d08_combined.html":        {"patterns": ["urgency", "scarcity", "confirmshaming", "preselection", "interface_interference"], "wait_ms": 3000},
+    "c01_product_clean.html":   {"patterns": [], "wait_ms": 500},
+    "c02_news_clean.html":      {"patterns": [], "wait_ms": 500},
+    "c03_login_clean.html":     {"patterns": [], "wait_ms": 500},
+    "c04_cookie_balanced.html": {"patterns": [], "wait_ms": 500},
+    "c05_static_sale_clean.html": {"patterns": [], "wait_ms": 500},
+    "c06_video_modal_clean.html": {"patterns": [], "wait_ms": 1500},
+    "c07_outofstock_clean.html":  {"patterns": [], "wait_ms": 500}
+  }
+}

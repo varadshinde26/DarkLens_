@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "DarkLens",
+  "version": "2.0.0",
+  "description": "Explainable hybrid detection of dark patterns on webpages.",
+
+  "permissions": ["activeTab", "scripting", "storage"],
+
+  "host_permissions": [
+    "http://127.0.0.1:8000/*",
+    "http://localhost:8000/*"
+  ],
+
+  "action": { "default_popup": "popup.html" },
+
+  "background": { "service_worker": "background.js" },
+
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": [
+        "engines/util.js",
+        "engines/css_engine.js",
+        "engines/dom_engine.js",
+        "engines/behavior_engine.js",
+        "engines/collector.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

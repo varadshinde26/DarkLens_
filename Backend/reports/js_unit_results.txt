@@ -1,0 +1,20 @@
+PASS WCAG contrast black/white = 21
+PASS WCAG contrast identical = 1
+PASS parseColor rgb/rgba/percent alpha
+PASS parseColor invalid -> null
+PASS blend alpha over white
+PASS timer hh:mm:ss
+PASS timer mm:ss
+PASS timer rejects seconds>59 / text / null
+PASS prominence ratio zero denominator
+PASS CSS: ordinary primary/secondary NOT flagged (ratio<4)
+PASS CSS: big vs tiny faint flagged
+PASS CSS: boundary ratio exactly 4.0 flagged, 3.99 not
+PASS CSS: classify choice labels
+PASS DOM: preselection scoring
+PASS DOM: gating regex positives/negatives
+PASS Behaviour: timer reset detected
+PASS Behaviour: normal countdown has no reset
+PASS Behaviour: tiny increase (<=5s) ignored; empty/one sample ok
+
+18 passed, 0 failed

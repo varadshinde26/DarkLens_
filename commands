@@ -1,0 +1,15 @@
+# DarkLens command cheat-sheet (run from the project root; no machine-specific paths)
+# --- setup
+python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r Backend/requirements-dev.txt
+playwright install chromium                                # only for browser tests
+# --- run backend
+cd Backend && uvicorn main:app --host 127.0.0.1 --port 8000
+# --- (re)train NLP model + metrics
+cd Backend && python train_nlp.py
+# --- tests
+cd Backend && python -m unittest discover -s tests -v      # backend unit/integration (+ FastAPI tests if installed)
+node tests/js_unit.test.js                                 # browser-engine unit tests
+python tests/run_controlled_eval.py                        # engines in real Chromium on seeded pages
+python tests/ui_integration.py                             # popup+content script+backend UI flow
+python tests/perf_test.py                                  # performance

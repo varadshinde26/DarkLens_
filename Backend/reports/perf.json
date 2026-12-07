@@ -1,0 +1,32 @@
+{
+  "backend_10_segments_ms": {
+    "mean": 1.9,
+    "p95": 2.2,
+    "max": 2.7
+  },
+  "backend_100_segments_ms": {
+    "mean": 6.7,
+    "p95": 7.3,
+    "max": 9.7
+  },
+  "backend_300_segments_ms": {
+    "mean": 24.2,
+    "p95": 28.2,
+    "max": 96.0
+  },
+  "backend_memory_MB": {
+    "peak_rss_before": 154,
+    "peak_rss_after_500_requests": 154
+  },
+  "browser_collect_large_dom": {
+    "elements": 7508,
+    "segments": 300,
+    "ms_each_run": [
+      86,
+      72,
+      44,
+      48,
+      60
+    ]
+  }
+}

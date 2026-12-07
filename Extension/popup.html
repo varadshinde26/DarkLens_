@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>DarkLens</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="app">
+
+
+        <!-- ================================= -->
+        <!-- HEADER -->
+        <!-- ================================= -->
+
+        <header class="header">
+
+            <div class="brand">
+
+                <div class="brand-icon">
+                    🔍
+                </div>
+
+                <div>
+
+                    <h1>DarkLens</h1>
+
+                    <p>
+                        Dark Pattern Detector
+                    </p>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+        <!-- ================================= -->
+        <!-- WEBSITE INFORMATION -->
+        <!-- ================================= -->
+
+        <section class="website-card">
+
+            <div class="website-icon">
+                🌐
+            </div>
+
+            <div class="website-info">
+
+                <span class="label">
+                    WEBSITE
+                </span>
+
+                <strong id="websiteName">
+                    Not analyzed
+                </strong>
+
+                <span
+                    id="websiteUrl"
+                    class="website-url"
+                >
+                    -
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- ANALYZE BUTTON -->
+        <!-- ================================= -->
+
+        <button
+            id="analyzeButton"
+            class="analyze-button"
+        >
+
+            <span class="analyze-icon">
+                🛡️
+            </span>
+
+            Analyze Page
+
+        </button>
+
+
+        <!-- ================================= -->
+        <!-- LOADING -->
+        <!-- ================================= -->
+
+        <div
+            id="loading"
+            class="loading hidden"
+        >
+
+            <div class="spinner"></div>
+
+            <div>
+
+                <strong>
+                    Analyzing webpage...
+                </strong>
+
+                <span>
+                    Detecting dark patterns
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- ERROR -->
+        <!-- ================================= -->
+
+        <div
+            id="errorBox"
+            class="error-box hidden"
+        >
+
+            <div class="error-icon">
+                ⚠️
+            </div>
+
+            <div>
+
+                <strong id="errorTitle">
+                    Backend Offline
+                </strong>
+
+                <p id="errorMessage">
+                    Please start FastAPI server.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- RISK CARD -->
+        <!-- ================================= -->
+
+        <section
+            id="riskCard"
+            class="risk-card risk-safe"
+        >
+
+            <div class="risk-top">
+
+                <div>
+
+                    <span class="label">
+                        RISK LEVEL
+                    </span>
+
+                    <div
+                        id="riskLevel"
+                        class="risk-level"
+                    >
+                        SAFE
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="riskScore"
+                    class="risk-score"
+                >
+                    0
+                </div>
+
+            </div>
+
+
+            <div class="progress-container">
+
+                <div
+                    id="riskProgress"
+                    class="progress-bar"
+                    style="width: 0%"
+                ></div>
+
+            </div>
+
+            <div class="progress-labels">
+
+                <span>Safe</span>
+                <span>High Risk</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- STATISTICS -->
+        <!-- ================================= -->
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🎯
+                </div>
+
+                <div>
+
+                    <strong id="totalDetections">
+                        0
+                    </strong>
+
+                    <span>
+                        Detections
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    📊
+                </div>
+
+                <div>
+
+                    <strong id="highConfidence">
+                        0
+                    </strong>
+
+                    <span>
+                        High Confidence
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- DETECTED PATTERNS -->
+        <!-- ================================= -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <span>
+                    🧠
+                </span>
+
+                <h2>
+                    Detected Patterns
+                </h2>
+
+            </div>
+
+            <div
+                id="patternSummary"
+                class="pattern-list"
+            >
+
+                <div class="empty-state">
+
+                    <span>
+                        🔎
+                    </span>
+
+                    <p>
+                        No analysis yet.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- DETAILS -->
+        <!-- ================================= -->
+
+        <section class="section">
+
+            <div class="section-title">
+
+                <span>
+                    📋
+                </span>
+
+                <h2>
+                    Analysis Details
+                </h2>
+
+            </div>
+
+
+            <div id="details">
+
+                <div class="empty-state">
+
+                    <span>
+                        💡
+                    </span>
+
+                    <p>
+                        Click Analyze Page to begin.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- ACTION BUTTONS -->
+        <!-- ================================= -->
+
+        <div class="bottom-actions">
+
+            <button
+                id="clearHighlights"
+                class="secondary-button"
+            >
+                ✨ Clear Highlights
+            </button>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- FOOTER -->
+        <!-- ================================= -->
+
+        <footer>
+
+            <span>
+                DarkLens
+            </span>
+
+            <span>
+                Explainable Dark Pattern Detection
+            </span>
+
+        </footer>
+
+
+    </div>
+
+
+    <script src="popup.js"></script>
+
+</body>
+
+</html>

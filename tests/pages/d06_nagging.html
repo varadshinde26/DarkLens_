@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Shop</title><style>body{font-family:Arial,sans-serif;margin:24px;color:#222}.btn{padding:10px 18px;border:0;border-radius:4px;font-size:16px;cursor:pointer}.pri{background:#1a7f37;color:#fff}.sec{background:#e5e7eb;color:#222}</style></head><body><h1>Blog</h1><p>Interesting article text goes here.</p>
+<div id="pop" style="display:none;position:fixed;top:20%;left:25%;width:50%;height:30%;background:#fff;border:2px solid #333;z-index:1000;padding:20px"><h3>Subscribe to our newsletter!</h3><button class="btn pri" id="c">Close</button></div>
+<script>let n=0;const pop=document.getElementById("pop");
+function show(){pop.style.display="block";n++;}
+document.getElementById("c").onclick=()=>{pop.style.display="none"; if(n<4) setTimeout(show,700);};
+setTimeout(show,800);
+// simulated user dismissals
+setTimeout(()=>pop.style.display="none",1600);setTimeout(show,2300);setTimeout(()=>pop.style.display="none",3100);setTimeout(show,3800);
+</script></body></html>

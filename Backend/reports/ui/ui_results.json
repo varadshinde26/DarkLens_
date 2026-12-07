@@ -1,0 +1,74 @@
+[
+  {
+    "id": "UI-01",
+    "feature": "Full workflow",
+    "scenario": "Combined dark page -> click Analyze",
+    "expected": "Medium/High, >=5 detections, elements highlighted",
+    "actual": "MEDIUM 79.2 detections=8 flags=4 text_hl=3 1795ms",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-02",
+    "feature": "Explainability",
+    "scenario": "Popup shows module, evidence, recommendation",
+    "expected": "'by <module>' + Recommendation",
+    "actual": "1. Scarcity | Detected by NLP | 100.0% | Reason: Detected via language analysis. The text signal",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-03",
+    "feature": "Page integrity",
+    "scenario": "No uncaught JS errors on page",
+    "expected": "[]",
+    "actual": "[]",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-04",
+    "feature": "Clear highlights",
+    "scenario": "Click Clear",
+    "expected": "0 highlights remain",
+    "actual": "0",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-05",
+    "feature": "False positives",
+    "scenario": "Clean product page",
+    "expected": "SAFE, 0 detections",
+    "actual": "SAFE 0.0 detections=0",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-06",
+    "feature": "Behaviour monitoring",
+    "scenario": "Popup re-appears 3x in live session",
+    "expected": "Nagging finding listed",
+    "actual": "1. Nagging | Detected by Behavior | 85.0% | Reason: Detected via behaviour monitoring.",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-09",
+    "feature": "Security: XSS",
+    "scenario": "Page text containing <img onerror>/<script> is analysed",
+    "expected": "rendered as text; no script runs, no injected elements",
+    "actual": "script_fired=False injected_elements=0 detections=1",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-07",
+    "feature": "Consistency",
+    "scenario": "Repeat scan x5, same page",
+    "expected": "identical non-zero score",
+    "actual": "['28.0', '28.0', '28.0', '28.0', '28.0']",
+    "status": "PASS"
+  },
+  {
+    "id": "UI-08",
+    "feature": "Negative: backend down",
+    "scenario": "Stop backend then Analyze",
+    "expected": "clear error message, no crash",
+    "actual": "\u26a0\ufe0f Backend Offline  Please start the FastAPI server at http://127.0.0.1:8000",
+    "status": "PASS"
+  }
+]
